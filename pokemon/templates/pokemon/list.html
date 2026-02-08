@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Pokédex Django</title>
+    <style>
+        .pokedex { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; font-family: sans-serif; }
+        .card { border: 1px solid #ddd; border-radius: 10px; padding: 10px; text-align: center; width: 150px; background: #f9f9f9; }
+        .card img { width: 100px; }
+        .type { font-size: 0.8em; color: white; background: #777; padding: 2px 8px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">Mon Pokédex</h1>
+    <div class="pokedex">
+        {% for pokemon in pokemons %}
+        <div class="card">
+            <p>#{{ pokemon.pokedex_id }}</p>
+            <img src="{{ pokemon.image_url }}" alt="{{ pokemon.name }}">
+            <h3>{{ pokemon.name }}</h3>
+            <span class="type">{{ pokemon.type_1 }}</span>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
