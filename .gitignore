@@ -1,0 +1,16 @@
+# Environnement virtuel
+.venv/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+local_settings.py
+
+# Windows
+Thumbs.db
+Desktop.ini
