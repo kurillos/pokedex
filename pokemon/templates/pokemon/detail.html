@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{% static 'pokemon/style.css' %}">
+    <title>{{ pokemon.name }} - Pokédex</title>
+</head>
+<body>
+    <div style="text-align: center; padding: 50px;">
+        <a href="{% url 'pokemon_list' %}">⬅️ Retour au Pokédex</a>
+        
+        <h1>{{ pokemon.name }}</h1>
+        <p>Numéro #{{ pokemon.pokedex_id }}</p>
+        
+        <img src="{{ pokemon.image_url }}" alt="{{ pokemon.name }}" style="width: 200px;">
+        
+        <div>
+            <span class="type type-{{ pokemon.type_1 }}">{{ pokemon.type_1 }}</span>
+        </div>
+    </div>
+</body>
+</html>
