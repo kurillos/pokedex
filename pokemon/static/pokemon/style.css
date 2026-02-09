@@ -25,6 +25,36 @@ body { background-color: #f4f4f4; font-family: 'Segoe UI', Tahoma, Geneva, Verda
     font-size: 0.9em;
 }
 
+.detail-card {
+    max-width: 600px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.stat-box {
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.description {
+    font-style: italic;
+    color: #555;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
 .type-grass { background-color: #78C850; }
 .type-fire { background-color: #F08030; }
 .type-water { background-color: #6890F0; }

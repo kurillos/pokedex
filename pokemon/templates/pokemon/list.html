@@ -8,6 +8,17 @@
 </head>   
 <body>
     <h1 style="text-align: center;">Mon Pokédex</h1>
+    <form method="GET" action="{% url 'pokemon_list' %}" style="text-align: center; margin-bottom: 30px;">
+    <input type="text" name="search" placeholder="Rechercher un Pokémon..." 
+           value="{{ request.GET.search }}"
+           style="padding: 10px; width: 300px; border-radius: 20px; border: 1px solid #ccc;">
+    <button type="submit" style="padding: 10px 20px; border-radius: 20px; background: #ee1515; color: white; border: none; cursor: pointer;">
+        Rechercher
+    </button>
+    {% if request.GET.search %}
+        <a href="{% url 'pokemon_list' %}" style="margin-left: 10px; color: #777;">Réinitialiser</a>
+    {% endif %}
+</form>
     <div class="pokedex">
         {% for pokemon in pokemons %}
         <a href="{% url 'pokemon_detail' pk=pokemon.pk %}" style="text-decoration: none; color: inherit;">
